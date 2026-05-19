@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment (do not commit venv)
+venv/
+env/
+.venv/
+
+# ML model files (auto-generated on first run)
+ml/models/*.pkl
+
+# Sensor data (auto-generated)
+data/sensor_log.csv
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Env files
+.env
+.env.local
+.env.production
+
+# Report screenshots (user-specific)
+report/dashboard.png
+report/inject.png
